@@ -1,11 +1,11 @@
 # NAME: Muse
 # DESC: Muse + Meta AI + Meta account login essentials
 # REPO: https://github.com/lizimeng996/quantumult-x-meta-rules
-# UPDATED: 2026-11-16
+# UPDATED: 2026-11-24
 # HOST: 6
 # HOST-SUFFIX: 20
 # TOTAL: 26
-# SOURCES: juner922/muse-loon-rules, Tartarus2014/Loon-Script, VPSDance/ai-proxy-rules, zhbcn/Rules, v2fly/domain-list-community, blackmatrix7/ios_rule_script, RIPEstat (AS32934/AS63293/AS54115)
+# SOURCES: juner922/muse-loon-rules, Tartarus2014/Loon-Script, VPSDance/ai-proxy-rules, v2fly/domain-list-community, blackmatrix7/ios_rule_script, RIPEstat (AS32934/AS63293/AS54115)
 #
 HOST,hatch.ecto1.ai,Muse
 HOST,meta-ohttp-config-prod.fastly-edge.com,Muse
