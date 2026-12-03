@@ -1,13 +1,13 @@
 # NAME: Meta
 # DESC: Muse + Meta AI + all Meta services/accounts + Meta IP ranges
 # REPO: https://github.com/lizimeng996/quantumult-x-meta-rules
-# UPDATED: 2026-11-27
+# UPDATED: 2026-12-03
 # HOST: 6
-# HOST-SUFFIX: 561
+# HOST-SUFFIX: 562
 # IP-CIDR: 81
 # IP6-CIDR: 43
 # IP-ASN: 3
-# TOTAL: 694
+# TOTAL: 695
 # SOURCES: juner922/muse-loon-rules, Tartarus2014/Loon-Script, VPSDance/ai-proxy-rules, v2fly/domain-list-community, blackmatrix7/ios_rule_script, RIPEstat (AS32934/AS63293/AS54115)
 #
 DOMAIN,hatch.ecto1.ai
@@ -551,6 +551,7 @@ DOMAIN-SUFFIX,theinstagramhack.com
 DOMAIN-SUFFIX,threads.com
 DOMAIN-SUFFIX,threads.net
 DOMAIN-SUFFIX,toplayerserver.com
+DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,viewpointsfromfacebook.com
 DOMAIN-SUFFIX,wa.me
 DOMAIN-SUFFIX,web-instagram.net
