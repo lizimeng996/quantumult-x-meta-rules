@@ -1,13 +1,13 @@
 # NAME: Meta
 # DESC: Muse + Meta AI + all Meta services/accounts + Meta IP ranges
 # REPO: https://github.com/lizimeng996/quantumult-x-meta-rules
-# UPDATED: 2026-12-03
+# UPDATED: 2026-12-08
 # HOST: 6
 # HOST-SUFFIX: 562
 # IP-CIDR: 81
-# IP6-CIDR: 43
+# IP6-CIDR: 44
 # IP-ASN: 3
-# TOTAL: 695
+# TOTAL: 696
 # SOURCES: juner922/muse-loon-rules, Tartarus2014/Loon-Script, VPSDance/ai-proxy-rules, v2fly/domain-list-community, blackmatrix7/ios_rule_script, RIPEstat (AS32934/AS63293/AS54115)
 #
 DOMAIN,hatch.ecto1.ai
@@ -700,6 +700,7 @@ IP-CIDR6,2c0f:ef78:3::/48,no-resolve
 IP-CIDR6,2c0f:ef78:5::/48,no-resolve
 IP-CIDR6,2c0f:ef78:9::/48,no-resolve
 IP-CIDR6,2c0f:ef78:c::/47,no-resolve
+IP-CIDR6,2c0f:ef78:e::/48,no-resolve
 IP-CIDR6,2c0f:ef78:10::/47,no-resolve
 IP-CIDR6,2c0f:ef78:12::/48,no-resolve
 IP-ASN,32934,no-resolve
